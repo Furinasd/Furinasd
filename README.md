@@ -1,6 +1,6 @@
-### Hi, I’m Jason.
+### Jason Yu · Games & AI
 
-I make games in Unreal and Unity. Sometimes I get carried away designing a single button.
+I make games and study AI agents. I’m drawn to changes you can feel with your thumb but barely see in a code review.
 
 In [**Soul Pet Quest**](https://github.com/Furinasd/Soul-Pet-Quest), I turned **Send** into a slingshot.
 
@@ -20,4 +20,4 @@ In [**Soul Pet Quest**](https://github.com/Furinasd/Soul-Pet-Quest), I turned **
 [**Transmit**](https://github.com/Furinasd/Transmit) lets you steal a boss’s momentum to break open the exit.  
 With [**Elysia Atelier**](https://github.com/Furinasd/elysia-atelier), I gave Codex illustrated stationery and a bookmark for long conversations.
 
-Lately I’ve been wondering if an AI agent and a human playtester would get stuck in the same spot.
+**Can an AI agent predict which version feels better to play when both pass the same tests?**
